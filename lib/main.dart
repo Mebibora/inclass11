@@ -80,7 +80,7 @@
 	    // row to insert
 	    Map<String, dynamic> row = {
 	      DatabaseHelper.columnName: 'Bob',
-	      DatabaseHelper.columnAge: 23
+	      //DatabaseHelper.columnAge: 23
 	    };
 	    final id = await dbHelper.insert(row);
 	    debugPrint('inserted row id: $id');
@@ -101,7 +101,7 @@
 	    Map<String, dynamic> row = {
 	      DatabaseHelper.columnId: 1,
 	      DatabaseHelper.columnName: 'Mary',
-	      DatabaseHelper.columnAge: 32
+	      //DatabaseHelper.columnAge: 32
 	    };
 	    final rowsAffected = await dbHelper.update(row);
 	    debugPrint('updated $rowsAffected row(s)');
